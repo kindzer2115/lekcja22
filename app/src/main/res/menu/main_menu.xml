@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_favorite"
+        android:icon="@drawable/ikonka"
+        android:title="Ulubione"
+        app:showAsAction="always" />
+
+    <item android:title="Zmień kolor tła" app:showAsAction="never">
+        <menu>
+            <item android:id="@+id/bg_red" android:title="Czerwony" />
+            <item android:id="@+id/bg_green" android:title="Zielony" />
+            <item android:id="@+id/bg_blue" android:title="Niebieski" />
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/action_reset"
+        android:title="Resetuj licznik"
+        app:showAsAction="never" />
+
+    <item android:title="Wielkość czcionki" app:showAsAction="never">
+        <menu>
+            <item android:id="@+id/font_small" android:title="Mała" />
+            <item android:id="@+id/font_medium" android:title="Średnia" />
+            <item android:id="@+id/font_large" android:title="Duża" />
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/action_toggle_image"
+        android:title="Pokaż obrazek"
+        android:checkable="true"
+        android:checked="true"
+        app:showAsAction="never" />
+
+</menu>
